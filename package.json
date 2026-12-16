@@ -10,7 +10,7 @@
     "cap:sync": "pnpm build && cap sync"
   },
   "devDependencies": {
-    "vite": "8.3.3",
+    "vite": "8.3.7",
     "@capacitor/cli": "8.5.2"
   },
   "dependencies": {
